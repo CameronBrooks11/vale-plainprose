@@ -18,3 +18,5 @@ The flag is required: without it the run stops at the first error.
 A single job gates the merge. The notable change is the new timeout.
 
 The files are copied, not synced, and CI state is per repo, not per search.
+
+It is worth reading the manual before the first run.
