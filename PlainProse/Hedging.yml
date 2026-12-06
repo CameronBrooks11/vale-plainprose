@@ -1,0 +1,10 @@
+# Hedges that soften a claim the writer should either make or drop.
+extends: existence
+message: "'%s' hedges; make the claim, or say what is uncertain and why."
+level: warning
+ignorecase: true
+tokens:
+  - arguably
+  - 'it (?:seems|appears) (?:that|as if)'
+  - '(?:could|might|may) potentially'
+  - 'to (?:some|a certain) extent'

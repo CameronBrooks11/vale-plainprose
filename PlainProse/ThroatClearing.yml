@@ -1,0 +1,14 @@
+# Openers that talk about the text instead of saying something.
+extends: existence
+message: "'%s' clears the throat; start with the point."
+level: warning
+ignorecase: true
+tokens:
+  - "let's dive in"
+  - "let's (?:take a look|explore|break (?:it|this) down)"
+  - "here's (?:the thing|what you need to know)"
+  - 'in this (?:section|post|article), (?:we|I) (?:will|explore|look)'
+  - 'it is important to note'
+  - 'it should be noted'
+  - 'I hope this helps'
+  - 'great question'

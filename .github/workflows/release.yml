@@ -1,0 +1,23 @@
+name: Release
+
+# A tag v* publishes PlainProse.zip, the package a repository's .vale.ini
+# points at. The zip holds the PlainProse/ directory and nothing else.
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build PlainProse.zip
+        run: zip -r PlainProse.zip PlainProse
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" PlainProse.zip --title "$GITHUB_REF_NAME" --notes "PlainProse $GITHUB_REF_NAME"

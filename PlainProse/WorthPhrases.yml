@@ -1,0 +1,8 @@
+# "Worth noting", "worth understanding": announcing that something matters instead of saying it.
+extends: existence
+message: "'%s' announces importance; state the thing itself."
+level: warning
+ignorecase: true
+tokens:
+  - "(?:it'?s|it is) worth \\w+ing"
+  - 'worth (?:noting|mentioning|highlighting|emphasi[sz]ing|calling out|pointing out|internali[sz]ing|understanding|remembering|keeping in mind)'

@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      VALE_VERSION: "3.28.1"
+      VALE_SHA256: "068954ad869ebec24b8dec6ebcd1cbb1fd5f5a83e966a35baedfae8b2cdc093a"
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install Vale, checksum verified
+        run: |
+          tarball="vale_${VALE_VERSION}_Linux_64-bit.tar.gz"
+          curl -fsSL --retry 3 -o "$tarball" \
+            "https://github.com/vale-cli/vale/releases/download/v${VALE_VERSION}/${tarball}"
+          echo "${VALE_SHA256}  ${tarball}" | sha256sum -c -
+          tar -xzf "$tarball" vale
+          sudo install -m 755 vale /usr/local/bin/vale
+          vale --version
+      - name: Test the rules against the fixtures
+        run: ./test.sh

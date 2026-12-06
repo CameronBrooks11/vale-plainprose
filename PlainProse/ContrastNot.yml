@@ -1,0 +1,9 @@
+# "Readiness is a gate, not a step": a contrast formula stated as insight.
+extends: existence
+message: "'%s' is an 'X, not Y' contrast formula; say what it is plainly."
+level: warning
+scope: sentence
+nonword: true
+tokens:
+  - '\b(?:is|are|was|were|be|becomes?)\s+(?:a|an|the)?\s*[\w-]+(?:\s[\w-]+)?,\s+not\s+(?:a|an|the|just|merely|only)?\s*[\w-]+'
+  - '\bnot (?:just|merely|only) (?:a|an|the)?\s*[\w-]+(?:\s[\w-]+)?,\s+(?:but|it)'

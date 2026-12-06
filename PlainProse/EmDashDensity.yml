@@ -1,0 +1,7 @@
+# More than one em dash in a paragraph: the reflexive habit, not deliberate use.
+extends: occurrence
+message: "More than one em dash in this paragraph; use a comma, colon, parentheses or a new sentence."
+level: warning
+scope: paragraph
+max: 1
+token: '—'

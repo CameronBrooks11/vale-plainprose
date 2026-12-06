@@ -1,0 +1,15 @@
+# Adverbs that add emphasis and no information.
+extends: existence
+message: "'%s' adds emphasis, not information; cut it or say what makes it so."
+level: warning
+ignorecase: true
+tokens:
+  - genuinely
+  - truly
+  - seamlessly
+  - effortlessly
+  - crucially
+  - importantly
+  - notably
+  - remarkably
+  - incredibly
