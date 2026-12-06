@@ -1,0 +1,13 @@
+# Long phrases with a short equivalent that means the same. Only phrases seen in
+# real text are listed; add one when it turns up, with a fixture line.
+extends: substitution
+message: "Use '%s' rather than '%s'."
+level: warning
+ignorecase: true
+swap:
+  utili[sz]e: use
+  utili[sz]es: uses
+  utili[sz]ed: used
+  utili[sz]ing: using
+  in order to: to
+  prior to: before
