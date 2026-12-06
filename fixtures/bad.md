@@ -10,7 +10,7 @@ It's worth noting that the build runs twice.
 
 The parser is genuinely fast.
 
-Let's delve into the details of the scheduler.
+The scheduler is a testament to careful design.
 
 This is arguably the best design.
 
