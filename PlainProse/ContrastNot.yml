@@ -1,9 +1,12 @@
 # "Readiness is a gate, not a step": a contrast formula stated as insight.
+# Narrowed to the aphorism shape, an article on both sides or "not just", so a
+# plain distinction such as "copied, not synced" passes.
 extends: existence
 message: "'%s' is an 'X, not Y' contrast formula; say what it is plainly."
 level: warning
 scope: sentence
 nonword: true
 tokens:
-  - '\b(?:is|are|was|were|be|becomes?)\s+(?:a|an|the)?\s*[\w-]+(?:\s[\w-]+)?,\s+not\s+(?:a|an|the|just|merely|only)?\s*[\w-]+'
+  - '\b(?:is|are|was|were|be|becomes?)\s+(?:a|an|the)\s+[\w-]+(?:\s[\w-]+)?,\s+not\s+(?:a|an|the)\s+[\w-]+'
+  - '\b(?:is|are|was|were|be|becomes?)\s+[\w-]+(?:\s[\w-]+)?,\s+not\s+(?:just|merely|only)\b'
   - '\bnot (?:just|merely|only) (?:a|an|the)?\s*[\w-]+(?:\s[\w-]+)?,\s+(?:but|it)'
