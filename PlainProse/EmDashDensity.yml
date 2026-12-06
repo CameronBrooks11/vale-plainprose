@@ -1,4 +1,4 @@
-# More than one em dash in a paragraph: the reflexive habit, not deliberate use.
+# More than one em dash in a paragraph: usually habit, where a comma or colon would do.
 extends: occurrence
 message: "More than one em dash in this paragraph; use a comma, colon, parentheses or a new sentence."
 level: warning

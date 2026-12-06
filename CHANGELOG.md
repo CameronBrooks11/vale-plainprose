@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The `HollowAdverbs` message no longer uses the "X, not Y" formula it would flag in prose.
+
 ## 0.2.0
 
 Rules narrowed after a run over real text; see [docs/rationale.md](docs/rationale.md).
