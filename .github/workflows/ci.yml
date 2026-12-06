@@ -27,3 +27,7 @@ jobs:
           vale --version
       - name: Test the rules against the fixtures
         run: ./test.sh
+      - name: Check this repo's prose with its own style
+        run: |
+          out="$(vale --output line --no-exit README.md CHANGELOG.md AGENTS.md docs)"
+          if [ -n "$out" ]; then echo "$out"; exit 1; fi
