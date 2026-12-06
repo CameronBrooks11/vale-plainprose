@@ -1,7 +1,7 @@
 # Adverbs that add emphasis and no information.
 # "Notably" only as a sentence opener: "notably X" can mean "in particular".
 extends: existence
-message: "'%s' adds emphasis, not information; cut it or say what makes it so."
+message: "'%s' adds emphasis and no information; cut it or say what makes it so."
 level: warning
 ignorecase: true
 tokens:
