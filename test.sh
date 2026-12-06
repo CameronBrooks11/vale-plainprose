@@ -14,6 +14,7 @@ expected=(
     "StockPhrases|13"
     "Hedging|15"
     "ThroatClearing|17"
+    "WordyPhrases|19"
 )
 
 fail=0

@@ -15,3 +15,5 @@ The scheduler is a testament to careful design.
 This is arguably the best design.
 
 It is important to note that the flag is required.
+
+We utilize a cache to skip the second build.
