@@ -1,8 +1,9 @@
 # vale-plainprose
 
-A [Vale](https://vale.sh) style that flags the habits of machine-written and padded
-prose: stacked em dashes, "X, not Y" formulas, announced importance, hollow
-adverbs, stock vocabulary, hedges and throat-clearing.
+A [Vale](https://vale.sh) style that flags padded prose: stacked em dashes,
+"X, not Y" formulas, announced importance, hollow adverbs, stock phrases, hedges,
+throat-clearing and wordy phrases. A finding is about the text and says nothing
+about who or what wrote it.
 
 Every rule is a warning. Vale fails a run only on errors, so adding the style
 reports findings without blocking anything. Promote a rule to error once a
@@ -16,16 +17,19 @@ repository's existing text passes it.
 | ---------------- | ----------------------------------------------------------------------- |
 | `EmDashDensity`  | more than one em dash in a paragraph                                    |
 | `ContrastNot`    | "X, not Y" formulas: "Readiness is a gate, not a step."                 |
-| `WorthPhrases`   | "worth noting", "worth understanding", "it's worth …ing"                |
-| `HollowAdverbs`  | genuinely, truly, seamlessly, crucially, importantly, notably, …        |
-| `SlopVocabulary` | delve, tapestry, a testament to, ever-evolving, in the realm of, …      |
+| `WorthPhrases`   | "worth noting", "worth understanding", "worth remembering", …           |
+| `HollowAdverbs`  | genuinely, truly, seamlessly, crucially, importantly, "notably,", …     |
+| `StockPhrases`   | a testament to, a rich tapestry of, in the realm of, game-changer, …    |
 | `Hedging`        | arguably, it seems that, could potentially, to some extent              |
 | `ThroatClearing` | "let's dive in", "it is important to note", "I hope this helps", …      |
+| `WordyPhrases`   | utilize → use, in order to → to, prior to → before                      |
 
 <!-- vale on -->
 
 `fixtures/bad.md` triggers each rule once, and `fixtures/good.md` holds near-misses
 that trigger none. `./test.sh` checks both, and CI runs it on every push.
+[docs/rationale.md](docs/rationale.md) gives each rule's basis, how often it was
+right on real text, and the rules left out on purpose.
 
 ## Use
 
@@ -34,7 +38,7 @@ Add the release zip to a repository's `.vale.ini`, pinned to a version:
 ```ini
 StylesPath = .vale/styles
 MinAlertLevel = suggestion
-Packages = https://github.com/CameronBrooks11/vale-plainprose/releases/download/v0.1.0/PlainProse.zip
+Packages = https://github.com/CameronBrooks11/vale-plainprose/releases/download/v0.2.0/PlainProse.zip
 
 [*.md]
 BasedOnStyles = PlainProse
