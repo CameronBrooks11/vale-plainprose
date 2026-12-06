@@ -11,7 +11,7 @@ expected=(
     "ContrastNot|7"
     "WorthPhrases|9"
     "HollowAdverbs|11"
-    "SlopVocabulary|13"
+    "StockPhrases|13"
     "Hedging|15"
     "ThroatClearing|17"
 )

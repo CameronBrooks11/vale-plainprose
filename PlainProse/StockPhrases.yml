@@ -1,0 +1,17 @@
+# Stock phrases: clichés that fill a sentence without saying anything specific.
+# Single words such as "delve" are not listed: on their own they are a word
+# choice, not a defect.
+extends: existence
+message: "'%s' is a stock phrase; say the specific thing."
+level: warning
+ignorecase: true
+tokens:
+  - 'a (?:rich )?tapestry of'
+  - 'a testament to'
+  - ever-evolving
+  - game-changer
+  - 'in the realm of'
+  - 'embark(?:s|ing)? on'
+  - 'unlock(?:s|ing)? the (?:power|potential)'
+  - 'navigat(?:e|ing) the complexit(?:y|ies)'
+  - 'in today''s (?:fast-paced|digital|ever-changing)'
