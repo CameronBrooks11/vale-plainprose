@@ -3,6 +3,9 @@
 ## Unreleased
 
 - The `HollowAdverbs` message no longer uses the "X, not Y" formula it would flag in prose.
+- `EmDashDensity` counts list items and blockquotes as paragraphs, which it
+  skipped before, and no longer counts a run of em dashes such as a separator
+  line. On the pilot sample its alerts rose from 280 to 403, all in Markdown docs.
 
 ## 0.2.0
 

@@ -40,7 +40,7 @@ that flags sound prose gets narrowed here, with a new near-miss in `good.md`.
 
 | Rule | Defect | Basis | Sampled: real problem | Known misses |
 | --- | --- | --- | --- | --- |
-| `EmDashDensity` | More than one em dash in a paragraph | House preference | Flagged by definition | A paired parenthetical dash counts as two. In plain text, a list counts as one paragraph. |
+| `EmDashDensity` | More than one em dash in a paragraph | House preference | Flagged by definition | A paired parenthetical dash counts as two. In Markdown, each list item and blockquote counts as a paragraph; in plain text, a whole list counts as one. A run of dashes, such as a separator line, is not counted. Does not run on LaTeX. |
 | `ContrastNot` | An "X, not Y" formula stated as insight: "Readiness is a gate, not a step." | House preference | 9 of 20 (3 unclear) | About half its matches are real distinctions between two concrete things: "a command runner, not a build system". No pattern separates the two. Read each one. It also misses the formula after a verb other than "be": "adds emphasis, not information". |
 | `WorthPhrases` | Announcing importance: "worth noting" | Convention | 6 of 7 | Text that quotes the phrase as a rule. |
 | `HollowAdverbs` | Emphasis with no information: "genuinely", "truly" | Convention | about 15 of 20 | "only if truly shared", where the adverb sets a condition. |
