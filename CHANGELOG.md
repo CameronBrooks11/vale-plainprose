@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.3.0
 
 - The `HollowAdverbs` message no longer uses the "X, not Y" formula it would flag in prose.
 - `EmDashDensity` counts list items and blockquotes as paragraphs, which it
