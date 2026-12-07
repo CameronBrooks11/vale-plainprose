@@ -6,6 +6,7 @@
 - `EmDashDensity` counts list items and blockquotes as paragraphs, which it
   skipped before, and no longer counts a run of em dashes such as a separator
   line. On the pilot sample its alerts rose from 280 to 403, all in Markdown docs.
+- The README notes that `ContrastNot` and `EmDashDensity` do not run on LaTeX.
 
 ## 0.2.0
 
