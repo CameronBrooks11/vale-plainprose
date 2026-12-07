@@ -1,7 +1,9 @@
 # More than one em dash in a paragraph: usually habit, where a comma or colon would do.
+# List items and blockquotes count as paragraphs. A run of em dashes, such as a
+# separator line, is not counted.
 extends: occurrence
 message: "More than one em dash in this paragraph; use a comma, colon, parentheses or a new sentence."
 level: warning
-scope: paragraph
+scope: [paragraph, list, blockquote]
 max: 1
-token: '—'
+token: '(?<!—)—(?!—)'

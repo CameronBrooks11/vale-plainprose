@@ -26,3 +26,8 @@ Several tools overlap, notably the two linters.
 We delve into the logs only when a run fails.
 
 The steps run in order, and each keeps the prior result.
+
+————————————
+
+- A list item with one em dash is fine — like this one.
+- Each item counts on its own — so this one is fine too.
