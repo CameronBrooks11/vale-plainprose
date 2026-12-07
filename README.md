@@ -60,9 +60,16 @@ PlainProse.HollowAdverbs = error
 
 ## Limits
 
-The rules match patterns and cannot judge meaning. "Copied, not symlinked" is a precise technical contrast
-that `ContrastNot` still flags, and no rule can tell whether an argument holds together.
-Treat a finding as a prompt to reread the sentence.
+<!-- vale off -->
+
+The rules match patterns and cannot judge meaning. "Just is a command runner, not a build
+system" is a precise distinction that `ContrastNot` still flags, and no rule can tell whether
+an argument holds together. Treat a finding as a prompt to reread the sentence.
+
+<!-- vale on -->
+
+In LaTeX, Vale 3.28.1 applies only its `text` and `raw` scopes, so `ContrastNot` (sentence
+scope) and `EmDashDensity` (paragraph scope) do not run on `.tex` files. The other rules do.
 
 ## Licence
 
