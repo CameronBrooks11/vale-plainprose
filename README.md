@@ -38,7 +38,7 @@ Add the release zip to a repository's `.vale.ini`, pinned to a version:
 ```ini
 StylesPath = .vale/styles
 MinAlertLevel = suggestion
-Packages = https://github.com/CameronBrooks11/vale-plainprose/releases/download/v0.3.0/PlainProse.zip
+Packages = https://github.com/CameronBrooks11/vale-plainprose/releases/download/v0.3.1/PlainProse.zip
 
 [*.md]
 BasedOnStyles = PlainProse

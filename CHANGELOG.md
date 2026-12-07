@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.3.1
 
 - `EmDashDensity` no longer checks list items. In a sample of 20 list-item
   findings from 0.3.0, 17 were field separators such as "Author 2007 — Title —
