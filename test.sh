@@ -16,7 +16,6 @@ expected=(
     "ThroatClearing|17"
     "WordyPhrases|19"
     "EmDashDensity|21"
-    "EmDashDensity|23"
 )
 
 fail=0

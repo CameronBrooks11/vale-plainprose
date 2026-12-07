@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- `EmDashDensity` no longer checks list items. In a sample of 20 list-item
+  findings from 0.3.0, 17 were field separators such as "Author 2007 — Title —
+  DOI" that read fine. Blockquotes still count, and a separator line still does
+  not. On the pilot sample its alerts fell from 403 to 286.
+
 ## 0.3.0
 
 - The `HollowAdverbs` message no longer uses the "X, not Y" formula it would flag in prose.

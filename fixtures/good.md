@@ -29,5 +29,5 @@ The steps run in order, and each keeps the prior result.
 
 ————————————
 
-- A list item with one em dash is fine — like this one.
-- Each item counts on its own — so this one is fine too.
+- A list item is not checked — Author 2007 — Title — like this reference.
+- Neither is this one — with two — dashes.
