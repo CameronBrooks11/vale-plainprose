@@ -15,7 +15,7 @@ repository's existing text passes it.
 
 | Rule             | Flags                                                                   |
 | ---------------- | ----------------------------------------------------------------------- |
-| `EmDashDensity`  | more than one em dash in a paragraph, list item or blockquote           |
+| `EmDashDensity`  | more than one em dash in a paragraph or blockquote                      |
 | `ContrastNot`    | "X, not Y" formulas: "Readiness is a gate, not a step."                 |
 | `WorthPhrases`   | "worth noting", "worth understanding", "worth remembering", …           |
 | `HollowAdverbs`  | genuinely, truly, seamlessly, crucially, importantly, "notably,", …     |

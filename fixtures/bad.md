@@ -18,6 +18,4 @@ It is important to note that the flag is required.
 
 We utilize a cache to skip the second build.
 
-- A list item counts — like a paragraph — when it has two.
-
 > A blockquote counts — like a paragraph — when it has two.
